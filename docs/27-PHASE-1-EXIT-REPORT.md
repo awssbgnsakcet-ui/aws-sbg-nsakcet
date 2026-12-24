@@ -57,5 +57,5 @@ This report is a documentation acceptance record, not proof of implemented featu
 ## Verification evidence
 - The changed-file review confirms this PR contains only Phase 1 documentation and phase/risk status updates; no application code, credentials, provider configuration or student data were added.
 - The new relative links among Phase 1 documents resolve to files in this repository. Phase 0's legacy Markdown-link audit had found and corrected two broken links.
-- PR CI run [#63](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51610984523) passed `npm install`, `npm run typecheck`, `npm run lint` and `npm run build` on PR head `b7e399c0d9cba22fe0e40583a510961572265fa1`. A follow-up CI run is required for this report update before merge.
+- PR [#2](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/pull/2) was merged by squash on 2026-12-24 as commit `3a06a953e6b9e9c418554d5cedac7d934fcf4983`. PR CI run [#65](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51611326407) passed install, typecheck, lint and production build on the final PR head. Post-merge CI run [#67](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51611497169) also passed all four checks on the merge commit.
 - Human institutional approval remains required for the deferred decisions above.
