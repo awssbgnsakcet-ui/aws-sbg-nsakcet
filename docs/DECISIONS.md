@@ -15,3 +15,9 @@
 - Exports use expiring secure links; admin chooses included records and expiry; automatic cleanup; expired exports regenerated only after verified support request.
 - Immutable audit history; correction by appended event. Retention policy must be purpose-based and legally reviewed.
 - Production support email, domain, admin identities, provider choices, and policies must be confirmed before launch.
+
+## Delivery workflow and phase gate
+
+Use this legacy decision index alongside the ADR directory. Material architecture, provider, data, privacy or security decisions require rationale, alternatives, consequences and owner approval where applicable; do not overwrite unresolved decisions as facts.
+
+The authoritative sequence, detailed tasks, deliverables, acceptance criteria and exit gates are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Do not begin dependent implementation before the current phase gate passes.
