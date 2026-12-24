@@ -22,3 +22,9 @@ Statuses: **Confirmed** means supplied by the project owner; **Proposed** means 
 - Privacy-by-design, least privilege, data minimization, documented retention, and recovery testing.
 
 Update this register whenever scope or acceptance criteria change.
+
+## Delivery workflow and phase gate
+
+Requirements are completed in Phase 1. Each requirement must be testable, linked to a workflow and acceptance evidence, and marked Confirmed, Proposed, Assumption, Open, Blocked or Verified. Do not implement dependent features while material requirements remain unresolved.
+
+The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.

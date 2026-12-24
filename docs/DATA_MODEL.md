@@ -11,3 +11,9 @@ Important rules:
 - Audit events should capture actor, action, timestamp, target, and reason where required; corrections append a new event.
 - Export/deletion jobs need status, reviewer, reason, expiry, and completion timestamps.
 - Avoid logging passwords, OTPs, session secrets, raw evidence, or full exported records.
+
+## Delivery workflow and phase gate
+
+This legacy data-model summary must remain consistent with the canonical data dictionary. Real-data collection is blocked until privacy, retention, identity and authorization gates pass.
+
+The authoritative sequence, detailed tasks, deliverables, acceptance criteria and exit gates are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Do not begin dependent implementation before the current phase gate passes.

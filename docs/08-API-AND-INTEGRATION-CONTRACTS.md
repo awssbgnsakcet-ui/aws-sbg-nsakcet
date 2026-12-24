@@ -13,3 +13,9 @@ No application API or external provider integration is implemented yet. Design e
 
 ## Integrations to evaluate
 Identity, PostgreSQL hosting, private object storage, email delivery, optional consent-based WhatsApp, observability, and hosting. Document provider-specific quotas, retries, failure fallback, data location, terms, costs and deletion behaviour before adoption.
+
+## Delivery workflow and phase gate
+
+Contracts are specified before implementation, then delivered in dependency order during Phases 5–7. Validate inputs and authorization server-side, make retries safe, and test errors, limits, idempotency and provider outages.
+
+The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
