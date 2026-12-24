@@ -6,7 +6,7 @@
 **Published branch:** `main`  
 **Pull request:** [#1 — Sequential workflow and detailed phase gates](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/pull/1)  
 **Merge commit:** `90f0b3725e743ef4870eaf3a2592d488764860bf`  
-**Audit outcome:** Phase 0 acceptance criteria met and the audit documentation merged into `main` on 2026-12-24. A post-merge CI run is tracked separately; the pre-merge CI passed on the exact PR head.
+**Audit outcome:** Phase 0 acceptance criteria met and the audit documentation merged into `main` on 2026-12-24. Post-merge CI run [#60](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51609703131) passed on main commit `cbaf77ba345528e6b135081a7a51b24d3948031e` after the documentation was merged.
 
 ## 1. Repository baseline
 
@@ -101,6 +101,6 @@ These are recorded follow-up items, not blockers to the repository/documentation
 - [x] Final CI run #55 passed after the final audit-report and phase-status updates.
 - [x] Phase status updated with evidence; Phase 0 exit gate met on the audit branch.
 - [x] PR #1 merged to `main` at `90f0b3725e743ef4870eaf3a2592d488764860bf`.
-- [ ] Confirm post-merge CI on `main` passes.
+- [x] Post-merge CI run #60 passed on `main` (install, typecheck, lint and build).
 - [ ] PR #1 reviewed and merged into `main` (repository publication step, not an audit finding).
 
