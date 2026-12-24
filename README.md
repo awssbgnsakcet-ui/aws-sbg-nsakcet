@@ -4,7 +4,9 @@ Official website project for the AWS Student Builder Group (SBG), NSAKCET, Hyder
 
 ## Project status
 
-**Current phase: public frontend scaffold and project documentation.** The public routes and baseline styling are in the repository. Authentication, server-side authorization, database persistence, admin tools, notifications, event registration, membership/volunteering workflows, and production deployment are **not implemented**. Do not collect real student information or treat the account page as functional.
+**Current state: public frontend scaffold and project documentation.** Public routes and baseline styling exist. Authentication, server-side authorization, database persistence, admin tools, notifications, event registration, membership/volunteering workflows, and production deployment are **not implemented**. Do not collect real student information or treat the account page as functional.
+
+**Delivery rule:** this project follows a strict sequential phase workflow. The detailed phase plan, tasks, acceptance criteria, gates and reporting template are in [Sequential Workflow and Phase Plan](docs/20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work must not jump ahead of the active phase's verified exit gate.
 
 ## Public routes
 
@@ -20,7 +22,7 @@ Official website project for the AWS Student Builder Group (SBG), NSAKCET, Hyder
 - `/privacy` — Draft privacy notice (requires approval)
 - `/account` — Informational placeholder only
 
-## Requirements and local development
+## Development setup
 
 - Node.js 20+
 - npm
@@ -30,6 +32,8 @@ npm install
 npm run dev
 ```
 
+Use `npm ci` only when a committed package lockfile exists. The lockfile/reproducibility requirement is tracked in Phase 2.
+
 ## Quality checks
 
 ```bash
@@ -38,11 +42,23 @@ npm run lint
 npm run build
 ```
 
-The GitHub Actions workflow runs these checks on pushes and pull requests. A configured workflow is not proof of success; inspect the [latest Actions run](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions).
+The GitHub Actions workflow is configured to run these checks. A configured workflow is not evidence of success; inspect the [latest Actions run](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions) and record the run URL and outcome in the phase status document.
 
-## Project documents
+## Documentation map
 
-Start with [project overview](docs/00-PROJECT-OVERVIEW.md), [requirements register](docs/01-DISCOVERY-AND-REQUIREMENTS.md), [roles and permissions](docs/02-ROLES-AND-PERMISSIONS.md), [workflows](docs/03-WORKFLOWS-AND-BUSINESS-RULES.md), [roadmap](docs/04-SCOPE-AND-ROADMAP.md), [architecture](docs/05-ARCHITECTURE-AND-STACK-DECISION.md), [testing plan](docs/12-TESTING-AND-QUALITY.md), [security/privacy threat model](docs/09-SECURITY-PRIVACY-THREAT-MODEL.md), and [launch checklist](docs/LAUNCH_CHECKLIST.md).
+- [Sequential workflow and detailed phase plan](docs/20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md) — authoritative phase order, tasks, acceptance criteria, exit gates and reporting rules.
+- [Project overview](docs/00-PROJECT-OVERVIEW.md)
+- [Requirements register](docs/01-DISCOVERY-AND-REQUIREMENTS.md)
+- [Roles and permissions](docs/02-ROLES-AND-PERMISSIONS.md)
+- [Workflows and business rules](docs/03-WORKFLOWS-AND-BUSINESS-RULES.md)
+- [Scope and roadmap](docs/04-SCOPE-AND-ROADMAP.md)
+- [Architecture and stack decision](docs/05-ARCHITECTURE-AND-STACK-DECISION.md)
+- [Development workflow](docs/11-DEVELOPMENT-WORKFLOW.md)
+- [Testing and quality](docs/12-TESTING-AND-QUALITY.md)
+- [Security/privacy threat model](docs/09-SECURITY-PRIVACY-THREAT-MODEL.md)
+- [Phase status and acceptance](docs/16-PHASE-STATUS-AND-ACCEPTANCE.md)
+- [Risk register and backlog](docs/17-RISK-REGISTER-AND-BACKLOG.md)
+- [Launch checklist](docs/LAUNCH_CHECKLIST.md)
 
 ## Security and privacy
 
