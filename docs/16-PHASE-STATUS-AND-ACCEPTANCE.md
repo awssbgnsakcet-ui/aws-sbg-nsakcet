@@ -36,7 +36,7 @@ This register must reflect evidence, not intention. Detailed phase tasks and gat
 - [Workflow/state machines](24-CORE-WORKFLOWS-AND-STATE-MACHINES.md): account eligibility, events, membership, volunteering, support, export and deletion.
 - [Data dictionary/retention](25-DATA-DICTIONARY-AND-RETENTION.md): purpose, access, sensitivity and explicit retention approval gates.
 - [Integration contracts](26-INTEGRATION-CONTRACTS-AND-DEPENDENCIES.md): provider-neutral requirements and failure behaviour.
-- [Phase 1 exit report](27-PHASE-1-EXIT-REPORT.md): acceptance review, defaults, deferred decisions and phase-gate decision.
+- [Phase 1 exit report](27-PHASE-1-EXIT-REPORT.md): acceptance review, defaults, deferred decisions and phase-gate decision. PR [#2](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/pull/2) merged into `main` as `3a06a953e6b9e9c418554d5cedac7d934fcf4983`; PR CI run [#65](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51611326407) and post-merge CI run [#67](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51611497169) passed install, typecheck, lint and build.
 - **Limits:** planning documents do not prove that features are implemented, legally approved, secure in production or ready to collect data. Exact retention periods, institutional policy, official contacts, domain, providers, named admins and content rights remain open. Dependent features must remain blocked until the appropriate approval is recorded.
 
 ## Gate review checklist
