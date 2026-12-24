@@ -1,7 +1,7 @@
 # Phase 2 Exit Report — Stack, Tooling and System Readiness
 
 **Date:** 2026-12-24  
-**Status:** In progress until final PR CI and post-merge checks pass  
+**Status:** PR checks passed; merge and post-merge verification pending  
 **Branch:** `chore/phase-2-readiness`
 
 ## Objective
@@ -11,7 +11,7 @@ Make the project reproducible, dependency-audited, maintainable and ready for de
 ## Changes in this phase
 
 - Generated and committed npm lockfile from the declared package ranges using GitHub Actions.
-- Upgraded Next.js and its matching ESLint config to the 16.5.3 line and aligned Node type definitions with Node 24 after audit found a moderate Next.js advisory and high-severity transitive PostCSS advisory whose available fix required a major upgrade.
+- Upgraded Next.js and matching ESLint config to the 16.5.3 line and aligned Node type definitions with Node 24 after audit found a moderate Next.js advisory and high-severity transitive PostCSS advisory whose available fix required a major upgrade. Upgraded ESLint to 10.x and migrated the config to the official flat-config format after the first CI run exposed a legacy-config incompatibility.
 - Declared Node.js 24.x in `.nvmrc` and changed CI to Node 24.
 - Changed CI from `npm install` to deterministic `npm ci`; enabled npm cache.
 - Added `npm audit --audit-level=moderate` before typecheck, lint and production build.
@@ -26,9 +26,9 @@ Make the project reproducible, dependency-audited, maintainable and ready for de
 |---|---|---|
 | Supported runtime/package manager declared | Pass (configuration review) | `.nvmrc`, package manifest and CI specify Node 24 and npm |
 | Lockfile committed and aligned with manifest | Pass (repository inspection) | `package-lock.json`, lockfile version 3, matches manifest ranges |
-| Clean install is reproducible in CI | Pending | Final PR CI must pass `npm ci` |
-| Dependency audit findings reviewed and tracked | Pass (initial audit); final CI pending | Initial Next.js/PostCSS advisories were addressed with a compatible major upgrade; lockfile workflow reported 0 vulnerabilities; CI repeats audit |
-| Typecheck, lint and production build | Pending | Final PR CI and post-merge CI required |
+| Clean install is reproducible in CI | Pass on PR head | CI run [#51613831243](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613831243) passed `npm ci` |
+| Dependency audit findings reviewed and tracked | Pass on PR head | Initial Next.js/PostCSS advisories addressed; lockfile refresh workflow [#51613755395](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613755395) passed audit; PR CI repeats it |
+| Typecheck, lint and production build | Pass on PR head | CI run [#51613831243](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613831243) passed all checks |
 | CI permissions and runtime appropriate | Pass (configuration review) | Read-only `contents: read`, Node 24 and existing concurrency cancellation |
 | Dependency update process exists | Pass (configuration review) | Dependabot weekly npm and GitHub Actions update PRs |
 | Environment and secret handling documented | Pass (documentation) | Phase 2 guide, README and `.gitignore` |
@@ -62,4 +62,4 @@ Phase 2 may be marked complete only after:
 2. The final diff is reviewed for lockfile consistency, secret leakage, temporary workflow removal and accurate documentation.
 3. The PR is merged, post-merge CI passes, and this report/status register are updated with exact evidence.
 
-If a check fails, Phase 2 remains in progress; inspect logs and fix it before merge.
+PR CI passed on head `b6a2a5a0e0a2a446e57e7cc7987fe374a5dc2143` in run [#51613831243](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613831243): `npm ci`, dependency audit, typecheck, ESLint and production build. The first CI attempt exposed a legacy ESLint configuration incompatibility; the configuration was migrated and the final PR checks passed. Phase 2 remains in progress until merge and post-merge CI pass.
