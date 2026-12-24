@@ -50,7 +50,7 @@ Avoid custom authentication and unnecessary microservices. Keep secrets server-s
 - **Maintenance:** Dependabot is configured for weekly npm and GitHub Actions update PRs. Updates must pass CI and be reviewed; automated updates are not automatically trusted or merged.
 - **CI baseline:** read-only repository permissions; Node 24; npm cache; `npm ci`; `npm audit --audit-level=moderate`; typecheck; lint; production build.
 
-Lockfile generation/audit workflow [#51613029250](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613029250) and lockfile refresh/audit workflow [#51613755395](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613755395) reported zero vulnerabilities. PR CI [#51613831243](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613831243) passed locked install, audit, typecheck, ESLint and production build on the PR head. Temporary lockfile workflows were removed after use; post-merge CI remains required.
+Lockfile generation/audit workflow [#51613029250](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613029250) and lockfile refresh/audit workflow [#51613755395](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613755395) reported zero vulnerabilities. Final PR CI [#51614039580](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51614039580) passed locked install, audit, typecheck, ESLint and production build on head `758db2297d12666de6cafb52b473852df4fcaf2e`. Temporary lockfile workflows were removed after use; post-merge CI remains required.
 
 ## Provider evaluation status
 
