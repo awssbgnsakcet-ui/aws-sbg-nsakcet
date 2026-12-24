@@ -19,3 +19,9 @@
 5. Implement identity and server-side permissions.
 6. Implement transactional event workflows and admin controls.
 7. Implement membership, volunteering, notifications, export/deletion and operations.
+
+## Delivery workflow and phase gate
+
+Prioritize work by phase dependency and risk. The active phase's acceptance criteria take precedence; later-phase implementation must not bypass prerequisites. Update this register when evidence, blockers or owner decisions change risk.
+
+The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time and do not mark a phase complete without recorded evidence.
