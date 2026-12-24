@@ -24,15 +24,17 @@ Official website project for the AWS Student Builder Group (SBG), NSAKCET, Hyder
 
 ## Development setup
 
-- Node.js 20+
-- npm
+- Node.js 24.x (see `.nvmrc`)
+- npm bundled with the supported Node.js release
+- A network connection for the first dependency installation
 
 ```bash
-npm install
+nvm use
+npm ci
 npm run dev
 ```
 
-Use `npm ci` only when a committed package lockfile exists. The lockfile/reproducibility requirement is tracked in Phase 2.
+If you do not use nvm, install Node.js 24.x and verify `node --version` before running `npm ci`. Do not use `npm install` for routine clean setup; update dependency manifests and lockfile together only when intentionally changing dependencies. Copy `.env.example` to `.env.local` only if local configuration is needed; never put real secrets in tracked files.
 
 ## Quality checks
 
