@@ -8,3 +8,9 @@
 - Explicitly documented that authentication, database, admin workflows, notifications, and production deployment are not implemented.
 
 This is not a production release. Test evidence and owner approval remain outstanding.
+
+## Delivery workflow and phase gate
+
+Release notes record verified changes only. Distinguish documentation/code changes, passing checks, deployed changes and owner approval. A phase or release is not complete merely because CI passes.
+
+The authoritative sequence, detailed tasks, deliverables, acceptance criteria and exit gates are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Do not begin dependent implementation before the current phase gate passes.
