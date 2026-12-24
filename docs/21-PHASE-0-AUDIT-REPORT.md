@@ -43,7 +43,7 @@ The source tree also includes the shared app layout, robots and sitemap metadata
 - GitHub Actions run [#53](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51607513293) passed on commit `264c942d6cf16d8cc9230d559f5b4c4942fb3ee4`.
 - Actual job steps passed on both recorded runs: `npm install`, `npm run typecheck`, `npm run lint`, `npm run build`.
 
-These results apply only to their exact commits. They do not prove product functionality, security, accessibility, dependency health, or production readiness. The final PR CI check must also pass after the final audit-report and phase-status updates.
+These results apply only to their exact commits. They do not prove product functionality, security, accessibility, dependency health, or production readiness. CI run [#55](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51607795833) passed after the final audit-report and phase-status updates, on commit `9d7299b9c7c94f99201780c0c4628d548d840f96`.
 
 ## 4. Documentation audit
 
@@ -96,6 +96,7 @@ These are recorded follow-up items, not blockers to the repository/documentation
 - [x] Documentation conflicts identified and corrected where safe.
 - [x] Relative Markdown links rechecked after corrections; zero broken local links remain.
 - [x] CI runs #52 and #53 passed for their documented commits.
+- [x] Final CI run #55 passed after the final audit-report and phase-status updates.
 - [x] Phase status updated with evidence; Phase 0 exit gate met on the audit branch.
 - [ ] PR #1 reviewed and merged into `main` (repository publication step, not an audit finding).
 
