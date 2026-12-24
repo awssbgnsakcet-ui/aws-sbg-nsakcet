@@ -31,3 +31,7 @@ Email for official records and important alerts. WhatsApp only with explicit con
 Define workflow states and business invariants during Phase 1; implement them only in their dependency order in Phases 5–7. Use database transactions/constraints and test duplicates, concurrency, invalid transitions and failures.
 
 The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
+
+## Detailed state transitions
+
+The complete state machines, allowed transitions, concurrency invariants, notification failure handling and export/deletion flows are documented in [24 — Core Workflows and State Transitions](24-CORE-WORKFLOWS-AND-STATE-MACHINES.md). Use that document as the detailed planning baseline when designing later phases.
