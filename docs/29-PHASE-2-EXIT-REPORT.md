@@ -26,9 +26,9 @@ Make the project reproducible, dependency-audited, maintainable and ready for de
 |---|---|---|
 | Supported runtime/package manager declared | Pass (configuration review) | `.nvmrc`, package manifest and CI specify Node 24 and npm |
 | Lockfile committed and aligned with manifest | Pass (repository inspection) | `package-lock.json`, lockfile version 3, matches manifest ranges |
-| Clean install is reproducible in CI | Pass on PR head | CI run [#51613831243](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613831243) passed `npm ci` |
+| Clean install is reproducible in CI | Pass on PR head | CI run [#51614039580](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51614039580) passed `npm ci` |
 | Dependency audit findings reviewed and tracked | Pass on PR head | Initial Next.js/PostCSS advisories addressed; lockfile refresh workflow [#51613755395](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613755395) passed audit; PR CI repeats it |
-| Typecheck, lint and production build | Pass on PR head | CI run [#51613831243](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613831243) passed all checks |
+| Typecheck, lint and production build | Pass on PR head | CI run [#51614039580](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51614039580) passed all checks |
 | CI permissions and runtime appropriate | Pass (configuration review) | Read-only `contents: read`, Node 24 and existing concurrency cancellation |
 | Dependency update process exists | Pass (configuration review) | Dependabot weekly npm and GitHub Actions update PRs |
 | Environment and secret handling documented | Pass (documentation) | Phase 2 guide, README and `.gitignore` |
@@ -62,4 +62,4 @@ Phase 2 may be marked complete only after:
 2. The final diff is reviewed for lockfile consistency, secret leakage, temporary workflow removal and accurate documentation.
 3. The PR is merged, post-merge CI passes, and this report/status register are updated with exact evidence.
 
-PR CI passed on head `b6a2a5a0e0a2a446e57e7cc7987fe374a5dc2143` in run [#51613831243](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613831243): `npm ci`, dependency audit, typecheck, ESLint and production build. The first CI attempt exposed a legacy ESLint configuration incompatibility; the configuration was migrated and the final PR checks passed. Phase 2 remains in progress until merge and post-merge CI pass.
+Final PR CI passed on head `758db2297d12666de6cafb52b473852df4fcaf2e` in run [#51614039580](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51614039580): `npm ci`, dependency audit, typecheck, ESLint and production build. The first CI attempt exposed a legacy ESLint configuration incompatibility; the configuration was migrated and final PR checks passed. Phase 2 remains in progress until merge and post-merge CI pass.
