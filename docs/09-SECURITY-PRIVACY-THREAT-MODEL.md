@@ -16,3 +16,9 @@ Student identity/contact details, enrollment evidence, sessions, event registrat
 
 ## Minimum release controls
 Threat model review; dependency scanning; security headers; HTTPS; authorization tests; backup and restore test; incident response contacts; privacy/legal review; and verified deletion/export lifecycle. Do not collect real student data before these controls are implemented and accepted.
+
+## Delivery workflow and phase gate
+
+Threat modelling starts in Phase 1 and is revisited in Phases 5–9 as the implementation changes. Do not collect real student data until identity, authorization, privacy terms, retention and minimum operational controls have passed their gates.
+
+The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
