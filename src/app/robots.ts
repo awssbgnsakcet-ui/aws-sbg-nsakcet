@@ -1,2 +1,10 @@
 import type { MetadataRoute } from "next";
-export default function robots(): MetadataRoute.Robots { return { rules: { userAgent: "*", allow: "/", disallow: ["/account"] }, sitemap: `${process.env.NEXT_PUBLIC_SITE_URL || "https://example.com"}/sitemap.xml` }; }
+
+// Set NEXT_PUBLIC_SITE_URL to the approved canonical production origin before deployment.
+export default function robots(): MetadataRoute.Robots {
+  const base = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  return {
+    rules: { userAgent: "*", allow: "/", disallow: ["/account"] },
+    sitemap: `${base}/sitemap.xml`,
+  };
+}
