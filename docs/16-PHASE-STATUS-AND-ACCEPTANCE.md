@@ -2,17 +2,17 @@
 
 Updated: 2026-12-24
 
-This register must reflect evidence, not intention. Detailed phase tasks and gates are defined in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). A phase is not complete until all exit criteria pass and required owner approval is recorded.
+This register must reflect evidence, not intention. Detailed phase tasks and gates are defined in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). A phase is not complete until its exit criteria pass and required owner approval is recorded.
 
 ## Current phase status
 
 | Phase | Status | Evidence / gap | Exit condition |
 |---|---|---|---|
-| 0 — Repository and documentation audit | In progress | Current repository and key docs inspected; workflow plan being consolidated. Full Markdown reconciliation and current CI evidence should be recorded. | Baseline, conflicts, routes, checks and open risks documented with evidence. |
-| 1 — Planning and requirements | In progress | Requirements, role, workflow, data, security and architecture documents exist; material domain/provider/policy decisions remain open. | Testable requirements and workflows reviewed; material decisions approved or blocked explicitly. |
-| 2 — Stack/tooling/system readiness | In progress | Next.js App Router, React, TypeScript, npm scaffold and CI exist. A previous Actions run passed typecheck, lint and build; lockfile/reproducibility and dependency audit remain to verify. | Clean install from committed lockfile, repeatable CI checks, audit review and architecture readiness evidence. |
+| 0 — Repository and documentation audit | **Complete on audit branch; PR pending review/merge** | Repository identity, default branch, 11 source routes, application baseline, CI job steps, 31 existing Markdown files, documentation conflicts, and open risks were inspected and recorded in [Phase 0 Audit Report](21-PHASE-0-AUDIT-REPORT.md). Two broken relative links were corrected; the post-fix local-link audit found no broken links. CI run #53 passed install, typecheck, lint and build on commit `264c942d6cf16d8cc9230d559f5b4c4942fb3ee4`. The main branch remains unchanged until PR #1 is merged. | Baseline, conflicts, routes, checks and open risks documented with evidence. **Met for the audit branch.** |
+| 1 — Planning and requirements | In progress | Requirements, role, workflow, data, security and architecture documents exist; material domain/provider/policy decisions remain open. No new Phase 1 implementation has started as part of this audit. | Testable requirements and workflows reviewed; material decisions approved or blocked explicitly. |
+| 2 — Stack/tooling/system readiness | In progress | Next.js App Router, React, TypeScript, npm scaffold and CI exist. A clean CI install, typecheck, lint and build have passed on the audit branch. A committed lockfile, reproducible `npm ci` install and dependency-audit review remain outstanding. | Clean install from committed lockfile, repeatable CI checks, audit review and architecture readiness evidence. |
 | 3 — UI/UX research and design | Not started | Design system and route-level specifications are not finalized. | Design, responsive behaviour, accessibility and content/assets reviewed. |
-| 4 — Frontend implementation | Scaffolded | Public routes exist; this is not finished UI. Route/accessibility/responsive acceptance is not yet evidenced. | Approved public UI passes route, responsive, accessibility and regression checks. |
+| 4 — Frontend implementation | Scaffolded | Public routes exist; this is not finished UI. Route/accessibility/responsive acceptance is not yet evidenced. Some internal links use ordinary anchors; review navigation consistency in Phase 4. | Approved public UI passes route, responsive, accessibility and regression checks. |
 | 5 — Backend and data foundation | Not started | No verified production database, API persistence, or server-side business logic. | Approved architecture, migrations, validation, transactions and integration tests. |
 | 6 — Identity and authorization | Not started | Authentication and server-side member authorization are not implemented. | Verified identity, eligibility, session/recovery and RBAC security tests pass. |
 | 7 — Core club workflows | Blocked | Event, membership, volunteering and notification workflows are not persisted; dependent on backend and identity. | End-to-end, concurrency, permission and failure-path acceptance passes. |
@@ -20,11 +20,15 @@ This register must reflect evidence, not intention. Detailed phase tasks and gat
 | 9 — Integrated release | Blocked | Production hosting/domain and owner release approval are unconfirmed. | Full release checklist and explicit authorized owner approval. |
 | 10 — Post-launch operations | Not started | No production launch verified. | Service ownership, monitoring and maintenance cadence active. |
 
-## Evidence log
+## Phase 0 evidence log
 
-- **Known CI evidence:** GitHub Actions run #45 reported success for typecheck, ESLint and production build: https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51603338653
-- This evidence applies only to those checks for that commit; it does not establish security, UX/accessibility acceptance, backend readiness or production readiness.
-- Update this log with the commit SHA, date, workflow URL, exact checks, outcome and unresolved failures for each later run.
+- **Repository baseline:** `main` at `7a19b875bf82f3dd17ca42fee81ba54a4524feb4` when the audit branch was created; repository is public.
+- **Route inventory:** 11 source page routes, listed in [Phase 0 Audit Report](21-PHASE-0-AUDIT-REPORT.md).
+- **CI run #53:** https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51607513293
+- **CI commit:** `264c942d6cf16d8cc9230d559f5b4c4942fb3ee4`
+- **Actual passing job steps:** `npm install`, `npm run typecheck`, `npm run lint`, `npm run build`.
+- **Documentation links:** inspected local Markdown links across the existing documentation set; corrected two broken links in legacy requirements/security summaries and confirmed no broken local links remained. The new audit report contains no local relative links.
+- **Known limits:** CI success is not proof of accessibility, functional acceptance, security, dependency health or production readiness. Branch protection could not be verified with the available GitHub integration permissions.
 
 ## Gate review checklist
 
