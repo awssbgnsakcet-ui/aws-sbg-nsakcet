@@ -16,3 +16,9 @@ Proposed entities: User, StudentProfile, EnrollmentEvidence, VerificationToken, 
 | AuditEvent | Security and administrative history | Append-only; avoid secrets and excessive personal data |
 
 Use opaque IDs, indexes for common lookups, explicit foreign keys, state constraints and migrations. Keep enrollment evidence and export files private. Retention must be purpose-based and reviewed against applicable requirements; do not retain indefinitely by default.
+
+## Delivery workflow and phase gate
+
+Data modelling is specified during Phases 1–2 and implemented in Phase 5 after provider/region approval. Document purpose, sensitivity, access, minimization, retention and deletion for every personal-data category; use synthetic data outside production.
+
+The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
