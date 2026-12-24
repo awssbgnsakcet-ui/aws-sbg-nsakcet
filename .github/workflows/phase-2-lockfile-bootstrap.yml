@@ -1,0 +1,34 @@
+name: Phase 2 lockfile bootstrap (temporary)
+on:
+  push:
+    branches: [chore/phase-2-readiness]
+permissions:
+  contents: write
+concurrency:
+  group: phase-2-lockfile-bootstrap
+  cancel-in-progress: false
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: chore/phase-2-readiness
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Generate lockfile from declared package ranges
+        run: npm install --package-lock-only --ignore-scripts
+      - name: Commit lockfile if it changed
+        run: |
+          if git diff --quiet -- package-lock.json; then
+            echo "Lockfile is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package-lock.json
+          git commit -m "build: generate npm lockfile for reproducible installs"
+          git push origin HEAD:chore/phase-2-readiness
