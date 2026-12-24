@@ -4,7 +4,7 @@ This plan is applied phase-by-phase according to [20 — Sequential Workflow and
 
 ## Current evidence
 
-The repository has a CI workflow configured to install dependencies and run typecheck, lint and build. A workflow definition is not evidence of success; inspect the actual Actions run and record its commit, URL, checks and result. A previously reported successful run covers only typecheck, ESLint and production build, not full product acceptance.
+The Phase 2 CI baseline is configured to run on Node.js 24 with `npm ci`, `npm audit --audit-level=moderate`, typecheck, ESLint and production build. A workflow definition is not evidence of success; inspect the actual Actions run and record its commit, URL, checks and result. Passing these checks is not full product acceptance and does not replace functional, accessibility, security or operational testing.
 
 ## Phase-aligned test layers
 

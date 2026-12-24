@@ -24,15 +24,17 @@ Official website project for the AWS Student Builder Group (SBG), NSAKCET, Hyder
 
 ## Development setup
 
-- Node.js 20+
-- npm
+- Node.js 24.x (see `.nvmrc`)
+- npm bundled with the supported Node.js release
+- A network connection for the first dependency installation
 
 ```bash
-npm install
+nvm use
+npm ci
 npm run dev
 ```
 
-Use `npm ci` only when a committed package lockfile exists. The lockfile/reproducibility requirement is tracked in Phase 2.
+If you do not use nvm, install Node.js 24.x and verify `node --version` before running `npm ci`. Do not use `npm install` for routine clean setup; update dependency manifests and lockfile together only when intentionally changing dependencies. Copy `.env.example` to `.env.local` only if local configuration is needed; never put real secrets in tracked files.
 
 ## Quality checks
 
@@ -57,6 +59,8 @@ The GitHub Actions workflow is configured to run these checks. A configured work
 - [Testing and quality](docs/12-TESTING-AND-QUALITY.md)
 - [Security/privacy threat model](docs/09-SECURITY-PRIVACY-THREAT-MODEL.md)
 - [Phase status and acceptance](docs/16-PHASE-STATUS-AND-ACCEPTANCE.md)
+- [Phase 2 stack, provider and environment evaluation](docs/28-PHASE-2-STACK-AND-ENVIRONMENT.md)
+- [Phase 2 exit report](docs/29-PHASE-2-EXIT-REPORT.md)
 - [Risk register and backlog](docs/17-RISK-REGISTER-AND-BACKLOG.md)
 - [Launch checklist](docs/LAUNCH_CHECKLIST.md)
 
