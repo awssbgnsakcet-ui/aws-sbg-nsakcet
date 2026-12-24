@@ -35,4 +35,4 @@ Home; About & Team; Events & Workshops; Membership; Volunteering; Projects & Ach
 
 This legacy requirements summary must not conflict with the current requirements register. Requirements are finalized in Phase 1 and must remain testable and traceable to acceptance evidence.
 
-Use [20 — Sequential Workflow and Phase Plan](../20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md) as the canonical source for phase order, acceptance criteria and exit gates.
+Use [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md) as the canonical source for phase order, acceptance criteria and exit gates.
