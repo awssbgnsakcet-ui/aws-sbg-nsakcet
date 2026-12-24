@@ -10,3 +10,9 @@
 - Review admin access and connected integrations regularly.
 
 No production monitoring, backups, or incident response integration is currently implemented in this scaffold.
+
+## Delivery workflow and phase gate
+
+Operational controls are designed early and implemented/tested in Phase 8 before release. Backups, restore drills, monitoring, incident response, cleanup jobs and support ownership must be evidenced rather than assumed.
+
+The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time and do not mark a phase complete without recorded evidence.
