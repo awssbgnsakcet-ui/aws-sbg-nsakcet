@@ -11,3 +11,9 @@
 | Privacy/export/deletion | Authorized privacy administrator | Document lawful purpose, review, retention and audit behaviour |
 
 Before changing accepted shared files, explain reason, dependencies and risk, make the smallest safe change, run regression checks, and update documentation. Destructive or material changes require owner approval.
+
+## Delivery workflow and phase gate
+
+Use the standard work cycle: inspect, scope, implement focused changes, test, review the diff, update docs/status, verify the gate, then report. Preserve existing work and seek owner approval for material scope, privacy, security, cost or architecture changes.
+
+The authoritative sequence, detailed tasks, deliverables, acceptance criteria and exit gates are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Do not begin dependent implementation before the current phase gate passes.
