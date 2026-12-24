@@ -54,7 +54,8 @@ The planning phase is complete **as a documented baseline with explicit deferral
 
 This report is a documentation acceptance record, not proof of implemented features, legal compliance, production security, or production readiness. The next permitted phase is Phase 2 — stack, tooling and system readiness. UI implementation, backend integrations and live data collection must follow their dependencies and phase gates.
 
-## Verification still required in this PR
-- Review Markdown links and consistency across legacy summary documents.
-- Run CI (install, typecheck, lint, production build) and record the exact result before merge.
+## Verification evidence
+- The changed-file review confirms this PR contains only Phase 1 documentation and phase/risk status updates; no application code, credentials, provider configuration or student data were added.
+- The new relative links among Phase 1 documents resolve to files in this repository. Phase 0's legacy Markdown-link audit had found and corrected two broken links.
+- PR CI run [#63](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51610984523) passed `npm install`, `npm run typecheck`, `npm run lint` and `npm run build` on PR head `b7e399c0d9cba22fe0e40583a510961572265fa1`. A follow-up CI run is required for this report update before merge.
 - Human institutional approval remains required for the deferred decisions above.
