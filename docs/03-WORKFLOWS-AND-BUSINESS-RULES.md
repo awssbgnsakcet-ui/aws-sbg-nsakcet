@@ -25,3 +25,9 @@ Deletion requests require admin review and flags for active memberships, upcomin
 
 ## Notifications
 Email for official records and important alerts. WhatsApp only with explicit consent, approved provider, opt-out support, and cost review.
+
+## Delivery workflow and phase gate
+
+Define workflow states and business invariants during Phase 1; implement them only in their dependency order in Phases 5–7. Use database transactions/constraints and test duplicates, concurrency, invalid transitions and failures.
+
+The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
