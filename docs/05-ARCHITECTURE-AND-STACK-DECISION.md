@@ -45,12 +45,12 @@ Avoid custom authentication and unnecessary microservices. Keep secrets server-s
 - **Runtime default:** Node.js 24.x, declared in `.nvmrc` and CI. Revisit when Node.js support status changes.
 - **Package manager:** npm; `package-lock.json` is committed and uses lockfile version 3.
 - **Reproducible install:** CI uses `npm ci`, not an unconstrained install.
-- **Framework security update:** Next.js and `eslint-config-next` were upgraded to the compatible Next.js 16.5.3 line after the initial audit identified a moderate Next.js advisory and a high-severity transitive PostCSS advisory that required a major upgrade for the available fix. Node types align with Node 24.
+- **Framework/security update:** Next.js and `eslint-config-next` were upgraded to the 16.5.3 line after the initial audit identified a moderate Next.js advisory and a high-severity transitive PostCSS advisory. ESLint was upgraded to 10.x and `eslint.config.mjs` migrated from legacy `FlatCompat` to the official flat-config imports; the unused direct `@eslint/eslintrc` dependency was removed. Node types align with Node 24.
 - **Audit evidence:** `npm audit` reported 0 vulnerabilities (0 info, low, moderate, high, critical) against the updated lockfile in the Phase 2 lockfile-generation workflow. PR CI must repeat the audit against a clean install.
 - **Maintenance:** Dependabot is configured for weekly npm and GitHub Actions update PRs. Updates must pass CI and be reviewed; automated updates are not automatically trusted or merged.
 - **CI baseline:** read-only repository permissions; Node 24; npm cache; `npm ci`; `npm audit --audit-level=moderate`; typecheck; lint; production build.
 
-The initial lockfile/audit evidence was produced by workflow [#51613029250](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613029250). The temporary lockfile-bootstrap workflow used to generate the lockfile was removed from the Phase 2 branch after use.
+Lockfile generation/audit workflow [#51613029250](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613029250) and lockfile refresh/audit workflow [#51613755395](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613755395) reported zero vulnerabilities. PR CI [#51613831243](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/actions/runs/51613831243) passed locked install, audit, typecheck, ESLint and production build on the PR head. Temporary lockfile workflows were removed after use; post-merge CI remains required.
 
 ## Provider evaluation status
 
