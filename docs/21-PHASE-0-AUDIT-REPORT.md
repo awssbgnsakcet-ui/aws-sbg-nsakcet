@@ -3,8 +3,10 @@
 **Project:** AWS Student Builder Group (SBG), NSAKCET, Hyderabad website  
 **Audit date:** 2026-12-24  
 **Audit branch:** `docs/sequential-phase-workflow`  
+**Published branch:** `main`  
 **Pull request:** [#1 — Sequential workflow and detailed phase gates](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/pull/1)  
-**Audit outcome:** Phase 0 acceptance criteria met on the audit branch. The pull request remains open for review/merge; `main` has not been changed by this PR.
+**Merge commit:** `90f0b3725e743ef4870eaf3a2592d488764860bf`  
+**Audit outcome:** Phase 0 acceptance criteria met and the audit documentation merged into `main` on 2026-12-24. A post-merge CI run is tracked separately; the pre-merge CI passed on the exact PR head.
 
 ## 1. Repository baseline
 
@@ -15,7 +17,7 @@
 - Follow-up documentation commit used by CI run #53: `264c942d6cf16d8cc9230d559f5b4c4942fb3ee4`
 - Visibility: public.
 - Initial repository tree: 71 entries, including 31 Markdown files. After adding this report, the audit branch contains 72 tree entries, including 32 Markdown files.
-- The main branch remains unchanged until PR #1 is merged.
+- PR #1 is merged; the audit documentation is now part of `main` at merge commit `90f0b3725e743ef4870eaf3a2592d488764860bf`.
 
 ## 2. Application and route inventory
 
@@ -98,5 +100,7 @@ These are recorded follow-up items, not blockers to the repository/documentation
 - [x] CI runs #52 and #53 passed for their documented commits.
 - [x] Final CI run #55 passed after the final audit-report and phase-status updates.
 - [x] Phase status updated with evidence; Phase 0 exit gate met on the audit branch.
+- [x] PR #1 merged to `main` at `90f0b3725e743ef4870eaf3a2592d488764860bf`.
+- [ ] Confirm post-merge CI on `main` passes.
 - [ ] PR #1 reviewed and merged into `main` (repository publication step, not an audit finding).
 
