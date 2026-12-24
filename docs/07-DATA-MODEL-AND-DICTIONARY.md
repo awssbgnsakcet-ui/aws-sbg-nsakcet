@@ -22,3 +22,7 @@ Use opaque IDs, indexes for common lookups, explicit foreign keys, state constra
 Data modelling is specified during Phases 1–2 and implemented in Phase 5 after provider/region approval. Document purpose, sensitivity, access, minimization, retention and deletion for every personal-data category; use synthetic data outside production.
 
 The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
+
+## Detailed data dictionary and retention gate
+
+Use [25 — Data Dictionary and Retention Baseline](25-DATA-DICTIONARY-AND-RETENTION.md) for data-category purposes, access boundaries, sensitivity, field minimization and retention approval requirements. The entities here are proposed only. Exact retention periods and evidence-collection policy require institutional approval before live collection.

@@ -17,3 +17,7 @@
 Role and permission rules are established in Phase 1 and enforced/tested during Phase 6. All protected reads and mutations require server-side authorization; UI-only hiding is not a security control.
 
 The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
+
+## Detailed permission matrix
+
+Use [23 — Role and Permission Matrix](23-ROLE-PERMISSION-MATRIX.md) as the detailed planning baseline, including pending/suspended states, assigned admin scopes, system-worker boundaries and negative authorization tests. This file remains a summary; no permissions are implemented until server-side checks are delivered and tested.
