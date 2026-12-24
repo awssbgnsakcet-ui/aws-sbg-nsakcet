@@ -14,3 +14,9 @@ Separate local development, staging/test and production where practical. Use dis
 5. Run smoke, accessibility and critical workflow checks.
 6. Deploy with rollback plan and monitor errors.
 7. Record release version, approver, test evidence and rollback outcome.
+
+## Delivery workflow and phase gate
+
+Deployment planning belongs to Phase 2; production deployment is deferred until Phase 9. Keep local/test/staging/production separated, keep secrets out of Git, and require smoke checks, monitoring, backup verification, rollback and explicit owner approval.
+
+The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
