@@ -20,3 +20,9 @@
 
 ## Boundaries
 This repository is a website project, not an official AWS service. Do not imply AWS endorsement or publish logos without permission. Support contact, domain, team roster, approved policies, hosting and provider choices remain open.
+
+## Delivery workflow and phase gate
+
+Project governance: Phase 0 establishes the verified baseline; Phases 1–2 settle requirements and tooling before design or implementation. Follow the phase gates in the canonical plan.
+
+The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
