@@ -19,3 +19,7 @@ Identity, PostgreSQL hosting, private object storage, email delivery, optional c
 Contracts are specified before implementation, then delivered in dependency order during Phases 5–7. Validate inputs and authorization server-side, make retries safe, and test errors, limits, idempotency and provider outages.
 
 The authoritative sequence, detailed task lists, deliverables, acceptance criteria, exit gates and phase-report template are in [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md). Work one phase at a time. Do not mark a phase complete without recorded evidence, and do not begin dependent implementation before the current phase gate passes.
+
+## Detailed provider-neutral contracts
+
+Use [26 — Integration Contracts and Dependency Map](26-INTEGRATION-CONTRACTS-AND-DEPENDENCIES.md) for provider capabilities, failure behaviour, dependency sequencing and vendor evaluation criteria. No provider is selected or integration implemented by this document; choices remain open until the Phase 2 review and authorized approval.
