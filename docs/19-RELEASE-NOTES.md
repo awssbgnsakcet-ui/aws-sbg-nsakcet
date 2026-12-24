@@ -1,5 +1,11 @@
 # Release notes
 
+## 2026-12-24 — sequential workflow and Phase 0 audit
+- Merged PR [#1](https://github.com/awssbgnsakcet-ui/aws-sbg-nsakcet/pull/1) into `main` (`90f0b3725e743ef4870eaf3a2592d488764860bf`).
+- Added the authoritative Phases 0–10 workflow with task details, deliverables, acceptance criteria and exit gates.
+- Added the Phase 0 repository audit report and reconciled existing project Markdown docs; corrected two broken local links.
+- Pre-merge CI passed on the exact PR head. Post-merge CI remains to be verified.
+
 ## Unreleased — initial scaffold and documentation
 - Added Next.js/React/TypeScript public website scaffold and shared responsive styling.
 - Added public route placeholders for club information, events, membership, volunteering, projects, resources/gallery, FAQ/contact, privacy and account access.
