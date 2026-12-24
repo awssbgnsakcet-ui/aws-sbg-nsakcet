@@ -16,4 +16,4 @@
 
 This legacy security summary supplements the current threat model. Security/privacy checks are continuous, with explicit gates in Phases 6, 8 and 9; no real student data before required controls are operational.
 
-Use [20 — Sequential Workflow and Phase Plan](../20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md) as the canonical source for phase order, acceptance criteria and exit gates.
+Use [20 — Sequential Workflow and Phase Plan](20-SEQUENTIAL-WORKFLOW-AND-PHASE-PLAN.md) as the canonical source for phase order, acceptance criteria and exit gates.
