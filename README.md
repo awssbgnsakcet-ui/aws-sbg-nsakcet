@@ -59,6 +59,8 @@ The GitHub Actions workflow is configured to run these checks. A configured work
 - [Testing and quality](docs/12-TESTING-AND-QUALITY.md)
 - [Security/privacy threat model](docs/09-SECURITY-PRIVACY-THREAT-MODEL.md)
 - [Phase status and acceptance](docs/16-PHASE-STATUS-AND-ACCEPTANCE.md)
+- [Phase 2 stack, provider and environment evaluation](docs/28-PHASE-2-STACK-AND-ENVIRONMENT.md)
+- [Phase 2 exit report](docs/29-PHASE-2-EXIT-REPORT.md)
 - [Risk register and backlog](docs/17-RISK-REGISTER-AND-BACKLOG.md)
 - [Launch checklist](docs/LAUNCH_CHECKLIST.md)
 
