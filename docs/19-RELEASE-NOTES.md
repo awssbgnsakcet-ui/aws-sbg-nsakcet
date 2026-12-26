@@ -6,7 +6,7 @@
 - Added the Phase 0 repository audit report and reconciled existing project Markdown docs; corrected two broken local links.
 - Pre-merge CI passed on the exact PR head. Post-merge CI remains to be verified.
 
-## Unreleased — initial scaffold and documentation
+## Unreleased — Phase 3 design preparation (documentation only)\n- Drafted route-by-route UX/design specification, design tokens, responsive rules, component states, accessibility checklist, and implementation boundary.\n- Added a content/asset approval register and recorded Phase 3 as in progress pending owner review.\n- Updated README, roadmap, decision index and current task tracking. No application code, dependencies, providers, or student-data collection were changed.\n\n## Unreleased — initial scaffold and documentation
 - Added Next.js/React/TypeScript public website scaffold and shared responsive styling.
 - Added public route placeholders for club information, events, membership, volunteering, projects, resources/gallery, FAQ/contact, privacy and account access.
 - Added GitHub Actions workflow and issue templates.
