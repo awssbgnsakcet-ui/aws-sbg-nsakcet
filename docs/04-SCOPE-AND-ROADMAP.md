@@ -20,7 +20,7 @@ Validate supported runtime and stack, lockfile/reproducible installs, dependency
 ## Phase 3 — UI/UX research and design
 Define information architecture, navigation, user flows, wireframes, responsive layouts, design tokens, accessible component states, approved content and asset permissions. Target WCAG 2.2 AA.
 
-**Exit gate:** page specifications and design system reviewed; accessibility and content requirements are testable.
+**Current status (2026-12-26):** Draft specification is available in [30 — Phase 3 UX and Design Specification](30-PHASE-3-UX-DESIGN-SPECIFICATION.md), and publication dependencies are listed in [31 — Phase 3 Content and Asset Approval Register](31-PHASE-3-CONTENT-ASSET-APPROVAL-REGISTER.md). Owner review is pending; this is documentation preparation, not approval to implement.\n\n**Exit gate:** every route has a reviewed page specification; design tokens and responsive/accessibility requirements are accepted; content/assets are approved or explicitly deferred; material open decisions and dependent blockers are recorded.
 
 ## Phase 4 — Frontend implementation
 Build the approved responsive public pages and reusable components, metadata, navigation and accessible states. Keep non-functional account/member actions clearly informational; do not collect real data.
