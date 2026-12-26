@@ -60,7 +60,7 @@ The GitHub Actions workflow is configured to run these checks. A configured work
 - [Security/privacy threat model](docs/09-SECURITY-PRIVACY-THREAT-MODEL.md)
 - [Phase status and acceptance](docs/16-PHASE-STATUS-AND-ACCEPTANCE.md)
 - [Phase 2 stack, provider and environment evaluation](docs/28-PHASE-2-STACK-AND-ENVIRONMENT.md)
-- [Phase 2 exit report](docs/29-PHASE-2-EXIT-REPORT.md)
+- [Phase 2 exit report](docs/29-PHASE-2-EXIT-REPORT.md)\n- [Phase 3 UX and design specification — draft for owner review](docs/30-PHASE-3-UX-DESIGN-SPECIFICATION.md)\n- [Phase 3 content and asset approval register](docs/31-PHASE-3-CONTENT-ASSET-APPROVAL-REGISTER.md)
 - [Risk register and backlog](docs/17-RISK-REGISTER-AND-BACKLOG.md)
 - [Launch checklist](docs/LAUNCH_CHECKLIST.md)
 
