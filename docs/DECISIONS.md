@@ -16,7 +16,7 @@
 - Immutable audit history; correction by appended event. Retention policy must be purpose-based and legally reviewed.
 - Production support email, domain, admin identities, provider choices, and policies must be confirmed before launch.
 
-## Delivery workflow and phase gate
+## Phase 3 design preparation — 2026-12-26\n\n- **Proposed, pending owner review:** preserve the current dark-tech visual identity and existing Next.js App Router; improve consistency incrementally rather than replacing the stack or redesigning from scratch. The route-by-route design is in [30 — Phase 3 UX and Design Specification](30-PHASE-3-UX-DESIGN-SPECIFICATION.md).\n- **Confirmed scope boundary:** Phase 3 is documentation and review only. Frontend implementation must wait for owner design review and explicit handling of content/asset blockers.\n- **Open:** event status, official domain/contact, brand asset permissions, team roster, privacy/retention approval, and provider decisions remain open; see [31 — Content and Asset Approval Register](31-PHASE-3-CONTENT-ASSET-APPROVAL-REGISTER.md).\n\n## Delivery workflow and phase gate
 
 Use this legacy decision index alongside the ADR directory. Material architecture, provider, data, privacy or security decisions require rationale, alternatives, consequences and owner approval where applicable; do not overwrite unresolved decisions as facts.
 
